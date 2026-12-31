@@ -1,0 +1,6 @@
+arxiv
+openai
+sentence-transformers
+numpy
+pypdf
+requests
